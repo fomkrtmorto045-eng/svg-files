@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset result="offOut" in="SourceGraphic" dx="0" dy="4"/>
+      <feGaussianBlur result="blurOut" in="offOut" stdDeviation="4"/>
+      <feBlend in="SourceGraphic" in2="blurOut" mode="normal"/>
+    </filter>
+    <style>
+      .icon { font-family: "Arial", sans-serif; font-size: 24px; font-weight: bold; }
+      .main-text { font-family: "Inter", sans-serif; font-size: 14px; font-weight: bold; }
+      .sub-text { font-family: "Inter", sans-serif; font-size: 11px; fill: #555; }
+      .center-text { font-family: "Inter", sans-serif; font-size: 18px; font-weight: bold; }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#f9f9f9"/>
+
+  <circle cx="500" cy="350" r="110" fill="#2d7dd2" filter="url(#shadow)"/>
+  <text x="500" y="340" class="center-text" fill="white" text-anchor="middle">ЯДРО КЛАСТЕРА</text>
+  <text x="500" y="370" class="sub-text" fill="#c0cff0" text-anchor="middle">Клініки, Лабораторії, Виробництво</text>
+
+  <g transform="translate(500, 350) rotate(-30)">
+    <rect x="150" y="-50" rx="20" ry="20" width="180" height="100" fill="#6bafe8" filter="url(#shadow)"/>
+    <text x="170" y="-10" class="icon" fill="white">🎓</text>
+    <text x="250" y="-15" class="main-text" fill="white" text-anchor="middle">Освіта та Наука</text>
+    <text x="250" y="5" class="sub-text" fill="#e0f0ff" text-anchor="middle">Університети, НДІ, Інновац. центри</text>
+    <text x="250" y="20" class="sub-text" fill="#e0f0ff" text-anchor="middle">| 1200+ студентів, 5 патентів/рік |</text>
+  </g>
+
+  <g transform="translate(500, 350) rotate(30)">
+    <rect x="150" y="-50" rx="20" ry="20" width="180" height="100" fill="#a07dc5" filter="url(#shadow)"/>
+    <text x="170" y="-10" class="icon" fill="white">💻</text>
+    <text x="250" y="-15" class="main-text" fill="white" text-anchor="middle">Цифрова Екосистема</text>
+    <text x="250" y="5" class="sub-text" fill="#eee0ff" text-anchor="middle">Телемедицина, ЕМЗ, Блокчейн</text>
+    <text x="250" y="20" class="sub-text" fill="#eee0ff" text-anchor="middle">| 90% цифровізація мед. карт |</text>
+  </g>
+
+  <g transform="translate(500, 350) rotate(90)">
+    <rect x="150" y="-50" rx="20" ry="20" width="180" height="100" fill="#f2994a" filter="url(#shadow)"/>
+    <text x="170" y="-10" class="icon" fill="white">💳</text>
+    <text x="250" y="-15" class="main-text" fill="white" text-anchor="middle">Фінансовий Блок</text>
+    <text x="250" y="5" class="sub-text" fill="#fff0e0" text-anchor="middle">Банки, Фонди, Лізинг обладнання</text>
+    <text x="250" y="20" class="sub-text" fill="#fff0e0" text-anchor="middle">| $5 млн. залучених інвестицій |</text>
+  </g>
+
+  <g transform="translate(500, 350) rotate(150)">
+    <rect x="150" y="-50" rx="20" ry="20" width="180" height="100" fill="#eb5757" filter="url(#shadow)"/>
+    <text x="170" y="-10" class="icon" fill="white">🏛️</text>
+    <text x="250" y="-15" class="main-text" fill="white" text-anchor="middle">Державне Управління</text>
+    <text x="250" y="5" class="sub-text" fill="#ffe0e0" text-anchor="middle">МОЗ, Місцева влада, Регулятори</text>
+    <text x="250" y="20" class="sub-text" fill="#ffe0e0" text-anchor="middle">| Участь у 3 нац. програмах |</text>
+  </g>
+
+  <g transform="translate(500, 350) rotate(210)">
+    <rect x="150" y="-50" rx="20" ry="20" width="180" height="100" fill="#27ae60" filter="url(#shadow)"/>
+    <text x="170" y="-10" class="icon" fill="white">📦</text>
+    <text x="250" y="-15" class="main-text" fill="white" text-anchor="middle">Логістика та Постачання</text>
+    <text x="250" y="5" class="sub-text" fill="#e0fff0" text-anchor="middle">Склади, Фармацевтичні компанії</text>
+    <text x="250" y="20" class="sub-text" fill="#e0fff0" text-anchor="middle">| 48 год. середня швидкість доставки |</text>
+  </g>
+  
+  <circle cx="500" cy="350" r="330" fill="none" stroke="#ccc" stroke-dasharray="8,8" stroke-width="1"/>
+  <text x="500" y="50" class="center-text" fill="#555" text-anchor="middle">ПАЦІЄНТИ / СОЦІАЛЬНІ ГРУПИ</text>
+  <text x="500" y="650" class="sub-text" fill="#555" text-anchor="middle">Фокус на людиноцентричному підході та зворотньому зв'язку</text>
+
+  <path d="M 400 270 A 100 100 0 0 1 580 270" fill="none" stroke="#2d7dd2" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="490" y="255" class="sub-text" fill="#2d7dd2" font-weight="bold">Потік Даних</text>
+
+  <path d="M 370 420 A 100 100 0 0 1 450 460" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="410" y="450" class="sub-text" fill="#27ae60" font-weight="bold">Інновації</text>
+
+  <path d="M 630 420 A 100 100 0 0 1 550 460" fill="none" stroke="#f2994a" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="590" y="450" class="sub-text" fill="#f2994a" font-weight="bold">Фінанси</text>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="6" markerHeight="4" refX="0" refY="2" orient="auto">
+      <polygon points="0 0, 6 2, 0 4" fill="currentColor" stroke="currentColor"/>
+    </marker>
+  </defs>
+
+  <text x="500" y="680" class="sub-text" fill="#333" text-anchor="middle">Схема ілюструє інтегровану flower-chart модель медичного кластера. Ядро взаємодіє із 5 ключовими секторами через потоки (інновації, дані, фінанси), які орієнтовані на Пацієнтів.</text>
+</svg>
